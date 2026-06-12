@@ -1,0 +1,10 @@
+{
+  "include": ["src", "scripts", "run_analysis.py"],
+  "extraPaths": ["src"],
+  "executionEnvironments": [
+    {
+      "root": ".",
+      "extraPaths": ["src"]
+    }
+  ]
+}

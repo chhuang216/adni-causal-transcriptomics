@@ -1,0 +1,53 @@
+# Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.ipynb_checkpoints/
+_extracted_*.py
+
+# Jupyter notebooks (converted to Python)
+*.ipynb
+
+# R session artifacts
+.RData
+.Rhistory
+.Rproj.user/
+
+# --- Local data (ADNI — do not publish) ---
+data/*
+!data/README.md
+!data/.gitkeep
+
+# --- Generated outputs ---
+results/*
+!results/.gitkeep
+figures/*
+!figures/.gitkeep
+img/
+*.png
+*.pdf
+*.svg
+
+# Large / derived data at repo root
+*.csv
+*.xlsx
+*.gml
+merged_output.csv
+geneExpressionDataWithADcondition.csv
+hgu219_probe_to_gene_mapping.csv
+
+# Archive and legacy work
+archive/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.tmp
+.idea/
+.vscode/*
+!.vscode/settings.json
