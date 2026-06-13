@@ -2,7 +2,7 @@
 
 Reproducible code for causal discovery, treatment-effect estimation, and SHAP explainability on ADNI peripheral-blood gene expression, as described in:
 
-> Huang, C.-H., Batarseh, F. A., & Ullah, A. *Unraveling genetic contributions to Alzheimer disease using a causal artificial intelligence approach.*
+> Huang, C.-H., Batarseh, F. A., & Ullah, A. *Prioritizing blood transcriptomic candidates for Alzheimer’s disease using a causal‑inference‑inspired AI workflow.*
 
 ## Overview
 
